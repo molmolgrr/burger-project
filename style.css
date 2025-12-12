@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.wrapper{
+    width: 1440px;
+    margin: 0 auto;
+    background-color:#1C1C1C;
+    color: white;
+}
+.container{
+    width: 1143px;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 40px ;
+}
+button{
+    width: 165px;
+    height: 49px;
+    border-radius: 5px;
+    background-color: #f6762c;
+    color: white;
+    border: none;
+}
+.banner{
+    width: 1440px;
+    height: 720px;
+    position: relative;
+}
+.banner img{
+    width: 1440px;
+    height: 720px;
+}
+.text{
+    position: absolute;
+    top: 160px; 
+    left: 160px;
+}
+.text h1{
+    font-size: 57px;
+    font-weight: 500px;
+}
+.text p {
+    font-size: 18px;
+    font-weight: 400px;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 100px;
+}
+.card{
+    width: 262px;
+    height: 323px;
+    top: 1001px;
+    left: 230px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #312F30;
+}
+.card img{
+    width: 262px;
+    height: 175px;
+}
+.card h4{
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 15px;
+}
+.card p{
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 15px;
+}
+.king{
+    width: 1440px;
+    border-color: #312F30;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+    gap: 100px;
+}
+.king img{
+    width: 500px;
+    height: 450px;
+}
+.king-text h3{
+    font-size: 44px;
+    font-weight: 500;
+}
+.king-text p{
+    font-size: 16px;
+    font-weight: 400;
+}
+.king-text span {
+    font-size: 20px;
+    font-weight: 500;
+    color: #f6762c;
+}
+.king-text{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.pivo{
+     width: 1440px;
+    border-color:black ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+    gap: 100px;   
+}
+.pivo img{
+    width: 700px;
+    height: 450px;
+}
+.pivo-text h3{
+    font-size: 44px;
+    font-weight: 500;
+}
+.pivo-text p{
+    font-size: 16px;
+    font-weight: 400;
+}
+.pivo-text span{
+    font-size: 20px;
+    font-weight: 500;
+    color: #f6762c;  
+}
+.pivo-text{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
